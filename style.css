@@ -182,6 +182,24 @@ nav {
   border-bottom: 1px solid var(--rule);
 }
 
+.site-logo-link {
+  text-decoration: none;
+}
+
+.site-logo-image {
+  display: block;
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+}
+
+.site-logo-wordmark {
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+}
+
 /* ── Section labels ── */
 .section-label {
   font-family: "Syne", sans-serif;
