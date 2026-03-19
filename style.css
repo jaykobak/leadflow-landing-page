@@ -256,6 +256,10 @@ nav {
   color: var(--ink);
 }
 
+.hero-dashboard-stat-num {
+  font-size: 1.6rem;
+}
+
 /* ── Ticker animation ── */
 @keyframes ticker {
   0% {
@@ -312,4 +316,14 @@ nav {
 
 #mobile-menu.open {
   display: flex;
+}
+
+@media (max-width: 767px) {
+  .hero-dashboard-stat-num {
+    font-size: 1.2rem;
+  }
+
+  #proof .stat-num {
+    font-size: 2.2rem;
+  }
 }

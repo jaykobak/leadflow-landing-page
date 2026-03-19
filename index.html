@@ -173,11 +173,11 @@
                             <div style="padding:24px;">
                                 <!-- Stats row -->
                                 <div
-                                    style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px;">
+                                    style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:20px;">
                                     <div
                                         style="background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:14px;">
-                                        <div
-                                            style="font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--ink);">
+                                        <div class="hero-dashboard-stat-num"
+                                            style="font-family:'Syne',sans-serif;font-weight:800;color:var(--ink);">
                                             247</div>
                                         <div style="font-size:0.72rem;color:var(--mid);margin-top:2px;">Leads Today
                                         </div>
@@ -185,8 +185,8 @@
                                             18%</div>
                                     </div>
                                     <div style="background:var(--accent);border-radius:6px;padding:14px;">
-                                        <div
-                                            style="font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:#fff;">
+                                        <div class="hero-dashboard-stat-num"
+                                            style="font-family:'Syne',sans-serif;font-weight:800;color:#fff;">
                                             94%</div>
                                         <div style="font-size:0.72rem;color:rgba(255,255,255,0.75);margin-top:2px;">
                                             Qualify Rate</div>
@@ -196,8 +196,8 @@
                                     </div>
                                     <div
                                         style="background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:14px;">
-                                        <div
-                                            style="font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--ink);">
+                                        <div class="hero-dashboard-stat-num"
+                                            style="font-family:'Syne',sans-serif;font-weight:800;color:var(--ink);">
                                             3.2s</div>
                                         <div style="font-size:0.72rem;color:var(--mid);margin-top:2px;">Avg Delivery
                                         </div>
@@ -249,7 +249,7 @@
                                             <div
                                                 style="width:28px;height:28px;border-radius:50%;background:var(--accent-light);display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:0.68rem;font-weight:800;color:var(--accent);">
                                                 RB</div>
-                                            <div style="flex:1;">
+                                            <div style="flex:1;min-width:0;">
                                                 <div style="font-size:0.75rem;font-weight:600;color:var(--ink);">Real
                                                     Estate — Buyer</div>
                                                 <div style="font-size:0.67rem;color:var(--mid);">Lagos, NG · Just now
@@ -264,7 +264,7 @@
                                             <div
                                                 style="width:28px;height:28px;border-radius:50%;background:#eff6ff;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:0.68rem;font-weight:800;color:#3b82f6;">
                                                 LC</div>
-                                            <div style="flex:1;">
+                                            <div style="flex:1;min-width:0;">
                                                 <div style="font-size:0.75rem;font-weight:600;color:var(--ink);">Legal —
                                                     Consultation</div>
                                                 <div style="font-size:0.67rem;color:var(--mid);">Abuja, NG · 2 min ago
@@ -279,7 +279,7 @@
                                             <div
                                                 style="width:28px;height:28px;border-radius:50%;background:#fdf4ff;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:0.68rem;font-weight:800;color:#a855f7;">
                                                 HS</div>
-                                            <div style="flex:1;">
+                                            <div style="flex:1;min-width:0;">
                                                 <div style="font-size:0.75rem;font-weight:600;color:var(--ink);">Home
                                                     Services — HVAC</div>
                                                 <div style="font-size:0.67rem;color:var(--mid);">Port Harcourt · 5 min
@@ -294,7 +294,7 @@
                                             <div
                                                 style="width:28px;height:28px;border-radius:50%;background:#fff1ee;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:0.68rem;font-weight:800;color:#e84b2f;">
                                                 MP</div>
-                                            <div style="flex:1;">
+                                            <div style="flex:1;min-width:0;">
                                                 <div style="font-size:0.75rem;font-weight:600;color:var(--ink);">Medical
                                                     —
                                                     New Patient</div>
@@ -310,7 +310,7 @@
                                             <div
                                                 style="width:28px;height:28px;border-radius:50%;background:#fffbeb;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:0.68rem;font-weight:800;color:#f59e0b;">
                                                 IP</div>
-                                            <div style="flex:1;">
+                                            <div style="flex:1;min-width:0;">
                                                 <div style="font-size:0.75rem;font-weight:600;color:var(--ink);">
                                                     Insurance —
                                                     Life Policy</div>
