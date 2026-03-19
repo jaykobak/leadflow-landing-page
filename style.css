@@ -345,3 +345,76 @@ nav {
     font-size: 2.2rem;
   }
 }
+
+@media (min-width: 320px) and (max-width: 375px) {
+  html {
+    font-size: 14px;
+  }
+
+  .site-logo-wordmark {
+    font-size: 1rem;
+  }
+
+  .section-label {
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+  }
+
+  #hero .hero-title {
+    font-size: clamp(1.95rem, 8.4vw, 2.2rem) !important;
+  }
+
+  #hero .hero-subtext {
+    font-size: 0.92rem !important;
+    line-height: 1.6 !important;
+  }
+
+  #hero .hero-badges span {
+    font-size: 0.72rem !important;
+  }
+
+  #industries h2,
+  #how-it-works h2,
+  #benefits h2,
+  #proof h2,
+  #cta h2 {
+    font-size: clamp(1.55rem, 8vw, 1.85rem) !important;
+    line-height: 1.2 !important;
+  }
+
+  #industries h3,
+  #how-it-works h3,
+  #benefits h4 {
+    font-size: 0.92rem !important;
+  }
+
+  #industries p,
+  #how-it-works p,
+  #benefits p,
+  #proof p,
+  #cta p,
+  footer p {
+    font-size: 0.82rem !important;
+    line-height: 1.6 !important;
+  }
+
+  #proof .stat-num {
+    font-size: 1.9rem !important;
+  }
+
+  .ticker-item {
+    font-size: 0.66rem;
+    letter-spacing: 0.1em;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    font-size: 0.86rem !important;
+  }
+
+  #cta input,
+  #cta select,
+  #cta button {
+    font-size: 0.86rem !important;
+  }
+}
