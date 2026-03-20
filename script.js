@@ -24,7 +24,7 @@ const leads = [
     { initials: 'HS', color: '#10b981', bg: '#ecfdf5', title: 'Home Services — Roofing', loc: 'Lagos, NG', status: 'NEW', statusColor: '#22c55e', statusBg: '#f0fdf4' },
 ];
 let feedIdx = 0;
-const MAX_FEED_ITEMS = 5;
+const MAX_FEED_ITEMS = 4;
 
 setInterval(() => {
     const feed = document.getElementById('lead-feed');
